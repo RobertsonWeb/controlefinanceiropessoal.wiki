@@ -31,5 +31,5 @@ pip freeze > requirements.txt
 adicionar arquivos para enviar ao git: git add .
 git commit -m "Add. requirements.txt" - rótulo da alteração no git"
 git push origin master - envia os arquivos para o servidor remoto git
-git status mostra 
+git status mostra a situação atual do controle no git 
 
