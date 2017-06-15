@@ -1,16 +1,32 @@
 **# Controle Financeiro Pessoal**
 
-Para fazer o controle de versão do software e armazená-lo no ___github___ a primeira etapa a ser feita é acessar o site github.com e criar um repositório para o projeto. No nosso exemplo o nome deste repositório será "controlefinanceiropessoal".
+Para fazer o controle de versão do software e armazená-lo no ___github___ a primeira etapa a ser feita é acessar o site github.com e criar um repositório para o projeto. 
 
 ![Criar projeto github](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela1.jpeg)
 
-O projeto será público
-Cria-se um diretório no hd
-Dentro do diretório criado executar os comando sugeridos pelo github no terminal
-O arquivo .gitignore não envia para o repositório os arquivos que foram especificados no gitignore
-venv
-.DS_Store //Arquivo do Mac OS
-*.pyc
+Nas definições do repositório deve-se informar o nome e o tipo de acesso. No nosso exemplo o nome deste repositório será "controlefinanceiropessoal" e será um projeto público.
+
+![Definições do projeto no github](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela2.jpeg)
+
+A próxima figura apresenta as linhas de comando que serão utilizadas no terminal para associarmos o diretório de trabalho com o github. 
+
+![Linhas de comando - github](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela3.jpeg)
+
+Cria-se o diretório de trabalho e depois executam-se os comandos sugeridos pelo github.
+
+![Linhas de comando - Terminal](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela4.jpeg)
+
+Dentro do diretório criado executar alguns os comandos sugeridos pelo github no terminal. Neste momento serão executados os comandos _git init_ (para inicializar o git) e _git remote add origin https://github.com/marcoscassal/controlefinanceiropessoal.git_ (determina o nome do servidor remoto, neste caso foi definido como remote)
+
+Os arquivos que forem especificados como conteúdo do **.gitignore** não são enviados para o repositório. O nome do arquivo deve iniciar com ".", assim ele ficará oculto. Nesta etapa não enviaremos os seguintes arquivos:
+
+venv - O ambiente virtual de desenvolvimento
+.DS_Store - Arquivos específicos para sistema operacional Mac
+*.pyc - Aquivos compilados do Python
+
+Cria-se um arquivo texto e como conteúdo os tipos de arquivos que não serão enviados ao repositório. Esse arquivo deve ser salvo no diretório de trabalho.
+
+![Conteúdo do .gitignore](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela5.jpeg)
 
 Dentro do diretório criar uma virtualenv com o comando:
 virtualenv venv
