@@ -16,20 +16,25 @@ Cria-se o diretório de trabalho e depois executam-se os comandos sugeridos pelo
 
 ![Linhas de comando - Terminal](https://github.com/RobertsonWeb/controlefinanceiropessoal/blob/master/imagens/Tela4.jpeg)
 
-Dentro do diretório criado executar alguns os comandos sugeridos pelo github no terminal. Neste momento serão executados os comandos _git init_ (para inicializar o git) e _git remote add origin https://github.com/marcoscassal/controlefinanceiropessoal.git_ (determina o nome do servidor remoto, neste caso foi definido como remote)
+Dentro do diretório criado executam-se alguns os comandos sugeridos pelo github no terminal. Neste momento serão executados os comandos:
+
+_git init_ (para inicializar o git) e 
+
+_git remote add origin https://github.com/marcoscassal/controlefinanceiropessoal.git_ (determina o nome do servidor remoto, neste caso foi definido como remote)
 
 Os arquivos que forem especificados como conteúdo do **.gitignore** não são enviados para o repositório. O nome do arquivo deve iniciar com ".", assim ele ficará oculto. Nesta etapa não enviaremos os seguintes arquivos:
 
 venv - O ambiente virtual de desenvolvimento
+
 .DS_Store - Arquivos específicos para sistema operacional Mac
+
 *.pyc - Aquivos compilados do Python
 
 Cria-se um arquivo texto e como conteúdo os tipos de arquivos que não serão enviados ao repositório. Esse arquivo deve ser salvo no diretório de trabalho.
 
 ![Conteúdo do .gitignore](https://github.com/RobertsonWeb/controlefinanceiropessoal/blob/master/imagens/Tela5.jpeg)
 
-O próximo passo é criar um ambiente virtual de desenvolvimento dentro do diretório de trabalho. O nome do nosso ambiente de desenvolvimento será **venv**. Para criar este ambiente utiliza-se o comando:
-**virtualenv venv**
+O próximo passo é criar um ambiente virtual de desenvolvimento dentro do diretório de trabalho. O nome do nosso ambiente de desenvolvimento será **venv**. Para criar este ambiente utiliza-se o comando **virtualenv venv**
 
 ![Criação do ambiente virtual de desenvolvimento](https://github.com/RobertsonWeb/controlefinanceiropessoal/blob/master/imagens/Tela6.jpeg)
 
@@ -37,13 +42,11 @@ A partir de agora todas as etapas serão realizadas no ambiente de desenvolvimen
 
 ![Ativação do ambiente de desenvolvimento](https://github.com/RobertsonWeb/controlefinanceiropessoal/blob/master/imagens/Tela7.jpeg)
 
-Nosso projeto é um sistema web e para tanto iremos fazer uso do framework _Django_. A instalação do Django em nosso ambiente de desenvolvimento é realizada com o uso do seguinte comando:
-**pip install Django**
+Nosso projeto é um sistema web e para tanto iremos fazer uso do framework _Django_. A instalação do Django em nosso ambiente de desenvolvimento é realizada com o uso do comando **pip install Django**
 
 ![Instalação do Django](https://github.com/RobertsonWeb/controlefinanceiropessoal/blob/master/imagens/Tela8.jpeg)
 
-Outro recurso que utilizaremos é o bootstrap, um framework para o _front-end_ do site. A biblioteca _**bootstrap3**_ do Python facilita o desenvolvimento com o uso de framework. Para instalar a biblioteca no usa-se o comando:
-**pip install django-bootstrap3**
+Outro recurso que utilizaremos é o bootstrap, um framework para o _front-end_ do site. A biblioteca _**bootstrap3**_ do Python facilita o desenvolvimento com o uso deste framework. Para instalar a biblioteca no usa-se o comando **pip install django-bootstrap3**
 
 ![Instalação do Bootstrap](https://github.com/RobertsonWeb/controlefinanceiropessoal/blob/master/imagens/Tela9.jpeg)
 
@@ -51,8 +54,7 @@ O comando **pip freeze** lista todas as bibliotecas que estão instaladas no amb
 
 ![Bibliotecas instaladas no ambiente](https://github.com/RobertsonWeb/controlefinanceiropessoal/blob/master/imagens/Tela10.jpeg)
 
-O arquivo _requirements.txt_ armazena o nome das bibliotecas que devem ser instaladas no ambiente. Faremos uso do **pip freeze** com direcionamento para o arquivo _requirements.txt_ com o uso do comando:
-**pip freeze > requirements.txt**
+O arquivo _requirements.txt_ armazena o nome das bibliotecas que devem ser instaladas no ambiente. Faremos uso do **pip freeze** com redirecionamento para o arquivo _requirements.txt_ com o uso do comando **pip freeze > requirements.txt**
 
 ![Geração do requirements.txt](https://github.com/RobertsonWeb/controlefinanceiropessoal/blob/master/imagens/Tela11.jpeg)
 
