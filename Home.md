@@ -56,9 +56,10 @@ O arquivo _requirements.txt_ armazena o nome das bibliotecas que devem ser insta
 
 ![Geração do requirements.txt](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela11.jpeg)
 
-Agora já temos arquivos que devem ser enviados para o git. Antes de iniciarmos o processo é necessário ativar a nossa conta no git hub, para isso devemos 
+Agora já temos arquivos que devem ser enviados para o git. Antes de iniciarmos o processo é necessário ativar a nossa conta no git hub, para isso devemos executar: **git config --global user.email "seu@email.com"**
 
-executar a seguinte sequência de comandos:
+Na sequência é apresentada uma lista de comandos que devem ser executados para o envio dos arquivos. Depois do comando **git push origin master**, para confirmar o envio, o git solicitará seu nome de usuário e senha.
+
 git add . (adicionar arquivos para enviar ao git, o "." indica que todos arquivos novos ou alterados serão enviados ao repositório)
 git commit -m "Add requirements.txt" (rótulo da alteração no git)
 git push origin master (envia os arquivos para o servidor remoto git)
