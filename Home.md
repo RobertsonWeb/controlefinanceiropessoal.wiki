@@ -1,7 +1,7 @@
-Welcome to the controlefinanceiropessoal wiki!
+**# Controle Financeiro Pessoal**
 
-Acessar github.com e criar um repositório (controlefinanceiropessoal) para o projeto
-
+Para fazer o controle de versão do software e armazená-lo no ___github___ a primeira etapa a ser feita é acessar o site github.com e criar um repositório para o projeto. No nosso exemplo o nome deste repositório será "controlefinanceiropessoal".
+/home/cassal/Pictures/Tela1.jpeg
 
 
 O projeto será público
