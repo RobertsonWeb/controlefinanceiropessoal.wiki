@@ -28,10 +28,14 @@ Cria-se um arquivo texto e como conteúdo os tipos de arquivos que não serão e
 
 ![Conteúdo do .gitignore](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela5.jpeg)
 
-Dentro do diretório criar uma virtualenv com o comando:
-virtualenv venv
+O próximo passo é criar um ambiente virtual de desenvolvimento dentro do diretório de trabalho. O nome do nosso ambiente de desenvolvimento será **venv**. Para criar este ambiente utiliza-se o comando:
+**virtualenv venv**
 
-Para tornar ativa a virtualenv source venv/bin/activate
+![Criação do ambiente virtual de desenvolvimento](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela6.jpeg)
+
+A partir de agora todas as etapas serão realizadas no ambiente de desenvolvimento, para isso é preciso ativar a virtualenv. Depois de executar o comando de ativação o prompt de comando vai exibir o nome do ambiente de desenvolvimento. O comando que realiza esta operação é: **source venv/bin/activate**
+
+![Ativação do ambiente de desenvolvimento](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela7.jpeg)
 
 Instalar a última versão do Django com o comando:
 pip install Django
