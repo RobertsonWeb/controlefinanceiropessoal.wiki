@@ -47,13 +47,21 @@ Outro recurso que utilizaremos é o bootstrap, um framework para o _front-end_ d
 
 ![Instalação do Bootstrap](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela9.jpeg)
 
-O comando pip freeze lista todas as bibliotecas que estão instaladas no ambiente virtual (virtualenv)
-. O arquivo requirements armazena o nome das bibliotecas que devem ser instaladas no ambiente.
+O comando **pip freeze** lista todas as bibliotecas que estão instaladas no ambiente virtual (virtualenv). 
 
-pip freeze > requirements.txt
+![Bibliotecas instaladas no ambiente](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela10.jpeg)
 
-adicionar arquivos para enviar ao git: git add .
-git commit -m "Add. requirements.txt" - rótulo da alteração no git"
-git push origin master - envia os arquivos para o servidor remoto git
-git status mostra a situação atual do controle no git 
+O arquivo _requirements.txt_ armazena o nome das bibliotecas que devem ser instaladas no ambiente. Faremos uso do **pip freeze** com direcionamento para o arquivo _requirements.txt_ com o uso do comando:
+**pip freeze > requirements.txt**
 
+![Geração do requirements.txt](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela11.jpeg)
+
+Agora já temos arquivos que devem ser enviados para o git. Antes de iniciarmos o processo é necessário ativar a nossa conta no git hub, para isso devemos 
+
+executar a seguinte sequência de comandos:
+git add . (adicionar arquivos para enviar ao git, o "." indica que todos arquivos novos ou alterados serão enviados ao repositório)
+git commit -m "Add requirements.txt" (rótulo da alteração no git)
+git push origin master (envia os arquivos para o servidor remoto git)
+git status (mostra a situação atual do controle no git)
+
+![Envio de arquivos ao git](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela12.jpeg)
