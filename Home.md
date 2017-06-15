@@ -33,15 +33,19 @@ O próximo passo é criar um ambiente virtual de desenvolvimento dentro do diret
 
 ![Criação do ambiente virtual de desenvolvimento](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela6.jpeg)
 
-A partir de agora todas as etapas serão realizadas no ambiente de desenvolvimento, para isso é preciso ativar a virtualenv. Depois de executar o comando de ativação o prompt de comando vai exibir o nome do ambiente de desenvolvimento. O comando que realiza esta operação é: **source venv/bin/activate**
+A partir de agora todas as etapas serão realizadas no ambiente de desenvolvimento, para isso é preciso ativar a virtualenv. Depois de executar a ativação o prompt de comando vai exibir o nome do ambiente de desenvolvimento. O comando que realiza esta operação é: **source venv/bin/activate**
 
 ![Ativação do ambiente de desenvolvimento](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela7.jpeg)
 
-Instalar a última versão do Django com o comando:
-pip install Django
+Nosso projeto é um sistema web e para tanto iremos fazer uso do framework _Django_. A instalação do Django em nosso ambiente de desenvolvimento é realizada com o uso do seguinte comando:
+**pip install Django**
 
-Será utilizado bootstrap como framework para o front-end do site. A biblioteca bootstrap3 do Python facilita o desenvolvimento com o uso de framework. Para instalar a biblioteca no Python usa-se o comando:
-pip install django-bootstrap3
+![Instalação do Django](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela8.jpeg)
+
+Outro recurso que utilizaremos é o bootstrap, um framework para o _front-end_ do site. A biblioteca _**bootstrap3**_ do Python facilita o desenvolvimento com o uso de framework. Para instalar a biblioteca no usa-se o comando:
+**pip install django-bootstrap3**
+
+![Instalação do Bootstrap](https://github.com/RobertsonWeb/controlefinanceiropessoal/Tela9.jpeg)
 
 O comando pip freeze lista todas as bibliotecas que estão instaladas no ambiente virtual (virtualenv)
 . O arquivo requirements armazena o nome das bibliotecas que devem ser instaladas no ambiente.
