@@ -68,3 +68,13 @@ git push origin master (envia os arquivos para o servidor remoto git)
 git status (mostra a situação atual do controle no git)
 
 ![Envio de arquivos ao git](https://github.com/RobertsonWeb/controlefinanceiropessoal/blob/master/docs/wiki/imagens/Tela12.jpeg)
+
+A partir do Django, criar um projeto (pasta projeto) para usar o framework Django:
+
+django-admin startproject projeto
+
+Feito isso, há:
+- manage.py: programa importante que gerencia as interações com o projeto
+- projeto:   pasta com a estrutura com tudo necessário para a construção do sistema
+	     settings.py - arquivo de configuração, como por exemplo o BD
+	     urls.py - relação de urls autorizadas/liberadas no projeto
